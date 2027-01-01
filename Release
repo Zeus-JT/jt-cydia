@@ -1,0 +1,17 @@
+Origin: JT Cydia
+Label: JT Cydia
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm
+Components: main
+Description: Repo personal de Jeremy para tweaks de iOS 9
+MD5Sum:
+ f5c4a7a93df25f00ffa40d9d247f61f1 925 Packages
+ 3f99c321c76b2c52f37609e77a236bb8 540 Packages.gz
+SHA1:
+ fe83063d3a37ce6b086a79e255e2b88fb77df67c 925 Packages
+ 71f44cccd08b01e93ae0bb2f0f54c5a543244175 540 Packages.gz
+SHA256:
+ 1a8eb63b523f4aad399d80375a6e41185b09fb030ae1b132fa9f8e57f936a2d8 925 Packages
+ f11791c8695ba337c858f281d394a415e977ca308570fa53149c336bcf9e3096 540 Packages.gz

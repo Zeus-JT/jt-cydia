@@ -1,0 +1,17 @@
+Package: com.matchstic.xenhtml
+Name: Xen HTML
+Version: 2.0.2~release
+Description: Run HTML widgets on the Lockscreen and Homescreen
+Section: Tweaks
+Depends: firmware (>= 9.0), mobilesubstrate, preferenceloader, firmware (>= 11.0) | com.unlimapps.uaunbox, com.rpetrich.rocketbootstrap
+Provides: com.groovycarrot.groovylock, com.bushe.lockhtml4, com.bushe.lockhtml3, com.bushe.lockhtml2, cydget, com.groovycarrot.sbhtml, com.junesiphone.xeninfo, com.modmyi.widgetweather3, com.matchstic.infostats2, com.matchstic.infostats
+Priority: optional
+Architecture: iphoneos-arm
+Author: Matt Clarke <matt@incendo.ws>
+dev: Matt Clarke <matt@incendo.ws>
+Maintainer: Matt Clarke <matt@incendo.ws>
+Filename: debs/com.matchstic.xenhtml_2.0.2~release_iphoneos-arm.deb
+Size: 8550752
+MD5sum: e11549538a066cdbc59f06424ee2c85c
+SHA1: f1caa798ec0b24412b89c5939272c18d84a6f942
+SHA256: 5b576339db054a7ebedf69888129e5ac176e2cd31c0c94da7bae48ab3d24a116
